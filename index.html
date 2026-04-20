@@ -1,34 +1,90 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Challenge_24.11.6137</title>
-
+    <title>Challenge 24.11.6137</title>
     <style>
+        table {
+            border-collapse: collapse;
+            width: 500px;
+        }
+
+        th {
+            background-color: orange;
+            padding: 10px;
+            border: 1px solid black;
+        }
+
+        td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+
         img {
-            width: 150Px;
-            height: 150px;
+            width: 100px;
         }
     </style>
 </head>
 <body>
-    <h1>Amikom Creative Economy Park 😁</h1>
-    <img  src="https://www.clipartmax.com/png/full/212-2125904_logo-amikom-full-color-logo-universitas-amikom-yogyakarta.png" alt="">
-    <p> <a href="amikom.ac.id">Universitas Amikom Yogyakarta</a> merupakan salah satu Perguruan Tinggi di
-        Yogyakarta yang saat ini memiliki 3 Fakultas yaitu Fakultas Ilmu Komputer, Fakultas Ekonomi dan Sosial
-    dan Fakultas Sains dan Teknologi. Universitas Amikom Yogyakarta menurut QS Stars dalam <i> Computer Science and Information Systems</i>
-    merupakan <b>Tinggi Swasta Rating Terbaik di Indonesia</b>
-    </p>
-    <h2> Visi Universitas Amikom Yogyakarta</h2>
-    <p><b>Universitas Amikom Yogyakarta</b>
-         adalah menjadi perguruan tinggi unggulan dunia dalam bidang ekonomi kreatif yang berbasis
-         kewirausahaan yang menebar kebajikan
-    </p>
-    <p>Perguruan tinggi unggulan dunia merupakan perguruan tinggi yang masuk daftar <u>750 perguruan tinggi yang dikeluarkan oleh
-        QS Ranking pada 2025</u> dan Perguruan tinggi unggulan dunia merupakan perguruan tinggi yang masuk daftar <u>500 perguruan tinggi yang dikeluarkan oleh QS Ranking pada tahun 2030</u>
-    </p>
-    <b>Tagline</b>
-    <blockquote>CREATIVE ECONOMY PARK</blockquote>
+
+<h2>Challenge_24.11.6137</h2>
+
+<!-- TABEL -->
+<table>
+    <tr>
+        <th colspan="3">Daftar Buku</th>
+    </tr>
+    <tr>
+        <td rowspan="3">
+            <img src="https://covers.vitalbook.com/vbid/9781284156546/width/200">
+        </td>
+        <td>judul</td>
+        <td>: Web Programming</td>
+    </tr>
+    <tr>
+        <td>harga</td>
+        <td>: Rp. 240.000,00</td>
+    </tr>
+    <tr>
+        <td>pengarang</td>
+        <td>: John Dean</td>
+    </tr>
+</table>
+
+<br>
+
+<!-- FORM (tanpa CSS) -->
+<p><b>Isilah formulir dibawah ini</b></p>
+
+<form>
+    Nama: <input type="text" placeholder="Nama Kamu"><br><br>
+    Password: <input type="password"><br><br>
+
+    Jenis Kelamin:
+    <input type="radio" name="jk" checked> Laki - Laki
+    <input type="radio" name="jk"> Perempuan
+    <br><br>
+
+    Hobi:
+    <input type="checkbox"> Membaca Buku
+    <input type="checkbox" checked> Menulis
+    <input type="checkbox"> Memancing
+    <br><br>
+
+    Asal Kota:
+    <select>
+        <option>Semarang</option>
+        <option>Jakarta</option>
+        <option>Bandung</option>
+    </select>
+    <br><br>
+
+    Komentar Anda:<br>
+    <textarea>Silahkan katakan isi hati anda</textarea>
+    <br><br>
+
+    <button type="submit">Mulai Proses!</button>
+</form>
+
 </body>
 </html>
