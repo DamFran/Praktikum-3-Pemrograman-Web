@@ -1,0 +1,139 @@
+/* Reset margin dan padding default */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Menggunakan flexbox pada body untuk layout utama vertikal */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header Banner */
+.header {
+    background-color: #4ba3c3;
+    /* Warna biru banner */
+
+}
+
+.banner-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #a6a6a6;
+    /* Warna abu-abu navbar */
+    display: flex;
+    justify-content: flex-end;
+    /* Memposisikan link di sebelah kanan */
+    padding: 10px 40px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    /* Jarak antar link */
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+/* Container Utama (Flexbox untuk dua kolom) */
+.container {
+    display: flex;
+    flex: 1;
+    /* Agar konten mengisi ruang kosong sisa halaman */
+}
+
+/* Sidebar Kiri (Biodata) */
+.sidebar {
+    background-color: #9ed5d0;
+    /* Warna teal/hijau muda */
+    width: 35%;
+    /* Lebar kolom kiri */
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.sidebar p {
+    font-size: 13px;
+    line-height: 1.4;
+    color: #000;
+}
+
+/* Konten Kanan (Pengalaman Kerja) */
+.main-content {
+    background-color: #ffffff;
+    /* Warna putih */
+    width: 65%;
+    /* Lebar kolom kanan */
+    padding: 20px 40px;
+}
+
+.main-content h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+/* Tabel Pengalaman Kerja */
+.experience-table {
+    width: 100%;
+    max-width: 600px;
+    border-collapse: collapse;
+}
+
+.experience-table th {
+    background-color: #a4dbd8;
+    /* Warna teal header tabel */
+    text-align: left;
+    padding: 6px 12px;
+    font-size: 13px;
+    color: #000;
+}
+
+.experience-table td {
+    background-color: #c1e6e4;
+    /* Warna teal baris tabel */
+    padding: 6px 12px;
+    font-size: 13px;
+    color: #000;
+}
+
+/* Footer */
+.footer {
+    background-color: #b3b3b3;
+    /* Warna abu-abu footer */
+    text-align: center;
+    padding: 12px;
+}
+
+.footer p {
+    font-size: 12px;
+    color: #000;
+}
